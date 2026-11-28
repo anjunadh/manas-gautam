@@ -1,0 +1,4 @@
+﻿Class,Before augmentation: Original Total,Before augmentation: Train (80%),Before augmentation: Test (20%),After augmentation: Total,After augmentation: Train (80%),After augmentation: Test (20%)
+COVID-19,"3,616","2,893",723,"6,509","5,786",723
+Normal,"10,192","8,154","2,038","18,345","16,307","2,038"
+Total,"13,808","11,047","2,761","24,854","22,093","2,761"

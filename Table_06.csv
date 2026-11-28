@@ -1,0 +1,18 @@
+﻿Parameter,U-Net + VGG-16,U-Net + ResNet-50,Proposed Hybrid (U-Net + VGG-16 + ResNet-50 + CRO),Hybrid (U-Net + Xception + DenseNet-121 + CRO)
+Input Shape,"(224, 224, 3)","(224, 224, 3)","(224, 224, 3)","(224, 224, 3)"
+Backbone,VGG-16,ResNet-50,VGG-16 + ResNet-50,Xception + DenseNet-121
+Segmentation Network,U-Net,U-Net,Attention U-Net,U-Net
+Pooling Layer,AveragePooling2D,AveragePooling2D,AveragePooling2D,GlobalAveragePooling2D
+Dense Layer 1 Units,64,64,128,128
+Dense Layer 1 Activation,ReLU,ReLU,ReLU,ReLU
+Dropout Rate,0.5,0.5,CRO-Tuned / 0.5,CRO-Tuned / 0.5
+Output Layer Units,1,1,1,2
+Output Layer Activation,Sigmoid,Sigmoid,Sigmoid,Sigmoid
+Loss Function,Binary Cross-Entropy,Binary Cross-Entropy,Binary Cross-Entropy + Dice Loss segmentation,Categorical Cross-Entropy
+Learning Rate,0.001,0.0001,CRO-Tuned 0.0005–0.002,CRO-Tuned 0.0005–0.002
+Optimizer,Adam,Adam,SGD / CRO-Optimized,CRO + Adam
+Epochs,10,10,30,10
+Batch Size,8,8,64,32
+Intermediate Feature Layer,block4_conv3 VGG-16,conv5_block3_out ResNet-50,block4_conv3 VGG-16 + conv5_block3_out ResNet-50,block13_sepconv2_act Xception
+Hyperparameter Optimization,No,No,Coral Reef Optimization (CRO),Coral Reef Optimization (CRO)
+Cross-Validation,5-Fold,5-Fold,5-Fold,5-Fold

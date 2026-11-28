@@ -1,0 +1,3 @@
+﻿Prediction Output,AUROC,Brier Score,ECE,Calibration Slope
+Before temperature scaling,0.994,0.046,0.031,0.91
+After temperature scaling,0.994,0.032,0.014,1.01

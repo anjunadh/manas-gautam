@@ -1,0 +1,10 @@
+﻿Hyperparameter-Search Strategy,Accuracy (%),Precision (%),Recall (%),F1-Score (%),AUROC,AUPRC,Brier Score,ECE
+Default configuration,96.40,96.10,96.80,96.40,0.986,0.979,0.052,0.038
+Random Search,94.85,95.20,94.40,94.80,0.979,0.970,0.061,0.029
+Bayesian Optimization (Optuna-TPE),96.92,97.30,96.55,96.92,0.991,0.987,0.042,0.019
+Particle Swarm Optimization (PSO),96.58,96.85,96.30,96.57,0.988,0.984,0.047,0.024
+Genetic Algorithm (GA),96.21,96.40,96.05,96.22,0.986,0.981,0.050,0.027
+Differential Evolution (DE),96.74,97.02,96.48,96.75,0.989,0.985,0.045,0.022
+Grey Wolf Optimizer (GWO),96.45,96.70,96.18,96.44,0.987,0.982,0.049,0.025
+Non-dominated Sorting Genetic Algorithm II (NSGA-II),96.83,97.15,96.52,96.84,0.990,0.986,0.044,0.021
+MO-CRO (Proposed),97.75,97.37,98.23,97.80,0.994,0.992,0.032,0.014

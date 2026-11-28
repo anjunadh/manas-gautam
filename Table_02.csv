@@ -1,0 +1,18 @@
+﻿Experimental Parameter,Configuration
+Classification architecture,Segmentation-guided VGG-16–ResNet-50 hybrid
+Number of candidate evaluations,30 per optimization method
+Candidate training duration,Maximum 12 epochs
+Final model training duration,Maximum 50 epochs
+Cross-validation,Five-fold grouped stratified cross-validation
+Input image resolution,224×224 pixels
+Classification categories,Normal (0) and COVID-19 (1)
+Hyperparameter search dimensions,Five
+Learning rate,10^{-5} to 2×10^{-3}
+Dropout probability,0.2–0.6
+Batch size,"16, 32, 64"
+Regularization coefficient,10^{-6} to 10^{-3}
+Fused-feature dimension,"128, 256, 512, 1024"
+Hyperparameter selection,Internal training and validation partitions
+Lung segmentation,Fixed U-Net during classifier optimization
+Single-objective criterion,Minimize 1-AUROC
+Multi-objective criteria,"Minimize 1-AUROC, ECE, and normalized computational complexity"

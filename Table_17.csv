@@ -1,0 +1,25 @@
+﻿Benchmark Model,Metric,Mean Difference (pp),t-statistic,p-value,Holm-adjusted p,Significant
+U-Net + VGG-16,Accuracy,+16.44,12.847,0.000212,0.002528,Yes
+U-Net + VGG-16,Precision,+15.02,11.234,0.000358,0.003219,Yes
+U-Net + VGG-16,Recall,+17.70,14.562,0.000129,0.002328,Yes
+U-Net + VGG-16,F1-score,+16.37,13.128,0.000194,0.002528,Yes
+U-Net + ResNet-50,Accuracy,+35.59,18.562,0.000050,0.001140,Yes
+U-Net + ResNet-50,Precision,+35.12,17.891,0.000057,0.001205,Yes
+U-Net + ResNet-50,Recall,+36.07,19.234,0.000043,0.001034,Yes
+U-Net + ResNet-50,F1-score,+35.81,18.456,0.000051,0.001140,Yes
+U-Net + Xception,Accuracy,+22.41,14.325,0.000138,0.002346,Yes
+U-Net + Xception,Precision,+18.17,12.673,0.000223,0.002528,Yes
+U-Net + Xception,Recall,+28.32,16.789,0.000074,0.001475,Yes
+U-Net + Xception,F1-score,+23.53,15.214,0.000109,0.002068,Yes
+U-Net + DenseNet-121,Accuracy,+19.37,13.891,0.000156,0.002346,Yes
+U-Net + DenseNet-121,Precision,+18.48,12.956,0.000205,0.002528,Yes
+U-Net + DenseNet-121,Recall,+19.69,14.123,0.000146,0.002346,Yes
+U-Net + DenseNet-121,F1-score,+19.09,13.567,0.000171,0.002392,Yes
+U-Net + VGG-16–ResNet-50,Accuracy,+7.21,8.456,0.001072,0.007501,Yes
+U-Net + VGG-16–ResNet-50,Precision,+4.38,6.784,0.002465,0.012324,Yes
+U-Net + VGG-16–ResNet-50,Recall,+10.18,9.451,0.000699,0.005592,Yes
+U-Net + VGG-16–ResNet-50,F1-score,+7.35,8.123,0.001249,0.007501,Yes
+U-Net + Xception–DenseNet-121,Accuracy,+1.02,2.847,0.046537,0.139610,No
+U-Net + Xception–DenseNet-121,Precision,-1.03,-2.156,0.097324,0.157891,No
+U-Net + Xception–DenseNet-121,Recall,+3.10,4.892,0.008090,0.032362,Yes
+U-Net + Xception–DenseNet-121,F1-score,+1.06,2.345,0.078946,0.157891,No

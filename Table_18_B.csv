@@ -1,0 +1,5 @@
+﻿Ref.,Model / Method,Dataset / Modality,IoU,Dice
+\cite{ref28a},Attention-enhanced U-Net,COVID-19 CT,0.8316,0.8658
+\cite{ref48a},LMSA-Net,COVID-19 CT,0.7627,0.7220
+\cite{ref49a},U-Net + CNN,COVID-19 infection dataset,0.6920,0.8136
+Proposed,MO-CRO-optimized U-Net,Chest X-ray,0.8558,0.9223

@@ -1,0 +1,9 @@
+﻿Optimization Method,Search Configuration,Control Parameters,Optimization Objective
+Random Search,Independent uniform sampling,"Learning rate: 10^{-5}–2×10^{-3}; dropout: 0.2–0.6; batch size: 16, 32, 64; regularization: 10^{-6}–10^{-3}; fusion dimension: 128, 256, 512, 1024",Minimize 1-AUROC
+Optuna-TPE,Sequential probabilistic sampling,Tree-structured Parzen Estimator; five-dimensional search; 30 candidate evaluations; fixed random seed,Minimize 1-AUROC
+PSO,Swarm size: 8,Inertia weight: 0.7; cognitive coefficient: 1.5; social coefficient: 1.5,Minimize 1-AUROC
+GA,Population size: 8,Crossover probability: 0.8; Gaussian mutation scale: 0.15,Minimize 1-AUROC
+DE,Population size: 8,Mutation factor: 0.7; crossover probability: 0.9,Minimize 1-AUROC
+GWO,Population size: 8,Exploration coefficient decreases linearly from 2 toward 0,Minimize 1-AUROC
+NSGA-II,Population size: 8,Crossover parameter: 0.9; Gaussian mutation scale: 0.15; Pareto ranking and crowding distance,"Minimize 1-AUROC, ECE, and C_{norm} (fixed U-Net)"
+MO-CRO (Proposed),Reef size: 4×5; initial occupation: 0.6,Broadcast spawning: 0.8; brooding scale: 0.15; settlement attempts: 3; asexual fraction: 0.1; depredation fraction: 0.1; depredation probability: 0.2,"Minimize 1-AUROC, ECE, 1-Dice, and C_{norm} (joint formulation)"

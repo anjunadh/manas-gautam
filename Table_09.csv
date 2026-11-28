@@ -1,0 +1,7 @@
+﻿Model,Accuracy,Precision,Recall,F1-score
+VGG-16,91.8,91.2,92.1,91.6
+ResNet-50,89.5,88.9,90.2,89.5
+Xception,93.2,92.8,93.5,93.1
+DenseNet-121,94.5,94.2,94.7,94.4
+Hybrid (VGG16 + ResNet50),96.4,96.1,96.8,96.4
+Proposed Model,97.75,97.37,98.23,97.80

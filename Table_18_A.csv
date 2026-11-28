@@ -1,0 +1,8 @@
+﻿Ref.,Model / Method,Dataset / Modality,Acc. (%),Prec. (%),Rec. (%),F1 (%)
+\cite{ref43a},CNN–Transformer fusion network,Chest X-ray,97.09,97.16,96.93,97.04
+\cite{ref44a},Swin Transformer-based WS segmentation,COVID-19 CT,87.62,–,–,–
+\cite{ref30a},CoronAid-CB-RESeg / Cov-AIDNet,CT COVID analysis,98.21,98.10,98.12,98.11
+\cite{ref45a},Hybrid feature selection + ML classifier,Chest X-ray,97.00,96.00,96.00,96.00
+\cite{ref46a},MobileNet–U-Net,Chest X-ray,98.19,97.62,93.98,95.77
+\cite{ref47a},ViTGNN (ViT + GNN),SARS-CoV-2 CT,95.98,96.07,96.01,95.98
+Proposed,U-Net + VGG-16 + ResNet-50 + MO-CRO,Chest X-ray,97.75,97.37,98.23,97.80
